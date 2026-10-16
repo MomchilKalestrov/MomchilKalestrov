@@ -2,14 +2,13 @@
 - I don't remember who :/
 
 I have migrated to [GitLab](gitlab.com/Momchil_Kalestrov/)! If you want
-to keep up to date with my CompSci journey, you should probably look
-there.
+to keep up to date with my CompSci journey, you should probably look there.
 
 # Good day/ night
 
 I am Momchil Kalestrov - a high school graduate residing in Bulgaria.
-I am currently studying programming. Is any of the code I write good?
-Well, when I put in effort, yes. When I'm not, it's still... readable.
+I am currently studying Computer Engineering at MSTU named after N. E. Bauman.
+Is any of the code I write good? Well, I like to think that it is.
 
 # Projects
 
