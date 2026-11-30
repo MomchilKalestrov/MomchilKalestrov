@@ -1,6 +1,3 @@
-> "Направо му давайте на това момче дипломата за висше образование и да почва работа"
-- I don't remember who :/
-
 I have migrated to [GitLab](gitlab.com/Momchil_Kalestrov/)! If you want
 to keep up to date with my CompSci journey, you should probably look there.
 
@@ -178,7 +175,6 @@ Is any of the code I write good? Well, I like to think that it is.
     <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40" />
 </p>
 
-![trophies](https://github-profile-trophy.vercel.app/?username=momchilkalestrov)
 [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=MomchilKalestrov&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
 
 _Psst, I use Arch, BTW_
